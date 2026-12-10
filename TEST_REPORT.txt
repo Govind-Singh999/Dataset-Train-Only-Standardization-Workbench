@@ -1,0 +1,16 @@
+Python 3.13.5 | Local regression execution
+test_cli_bad_json (test_main.Tests.test_cli_bad_json) ... ok
+test_cli_demo (test_main.Tests.test_cli_demo) ... ok
+test_empty_train (test_main.Tests.test_empty_train) ... ok
+test_mean (test_main.Tests.test_mean) ... ok
+test_no_leakage (test_main.Tests.test_no_leakage) ... ok
+test_nonfinite (test_main.Tests.test_nonfinite) ... ok
+test_population (test_main.Tests.test_population) ... ok
+test_ragged (test_main.Tests.test_ragged) ... ok
+test_scale (test_main.Tests.test_scale) ... ok
+test_transform (test_main.Tests.test_transform) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.086s
+
+OK
